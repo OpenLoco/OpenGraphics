@@ -153,4 +153,4 @@ You will need a GitHub account to contribute to the repository in any manner. Pl
 
 ## License
 
-**OpenGraphics** is licensed under the MIT license.
+**OpenGraphics** is licensed under the CC BY-NC-SA 4.0 license.
